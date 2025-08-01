@@ -1,0 +1,117 @@
+* {
+  -webkit-transition: all 0.7s;
+  transition: all 0.7s;
+}
+
+/*
+===============
+header
+===============
+*/
+header {
+  padding: 0 10vw;
+  height: 10vh;
+  display: -ms-grid;
+  display: grid;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.nav-center {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+.nav-center h1 {
+  color: white;
+}
+
+.nav-links {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: auto auto;
+      grid-template-columns: auto auto;
+  gap: 1rem;
+  list-style: none;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.nav-links li a {
+  color: #0f172a;
+}
+
+/*
+==============
+Main
+==============
+*/
+main {
+  place-items: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  text-align: center;
+  padding: 0 10vw;
+}
+
+.container {
+  text-align: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  width: 90%;
+  min-height: 200px;
+  margin-top: 5rem;
+  text-transform: capitalize;
+  border: 1px solid rgba(196, 186, 186, 0.658);
+  border-radius: 0.3rem;
+  padding: 2rem;
+  -webkit-transition: all 0.3s;
+  transition: all 0.3s;
+  -webkit-box-shadow: -1px 0px 11px 4px rgba(0, 0, 0, 0.47);
+          box-shadow: -1px 0px 11px 4px rgba(0, 0, 0, 0.47);
+  background-color: white;
+}
+
+.groceryBud {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: auto 4rem;
+      grid-template-columns: auto 4rem;
+  padding: 1rem 0;
+}
+
+#groceryItem {
+  background-color: #f1f5f8;
+}
+
+.item {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  padding: 0.3rem 0.8rem;
+  border-radius: 0.5rem;
+}
+
+.item:hover {
+  background-color: #f1f5f8;
+}
+
+.red {
+  color: red;
+}
+/*# sourceMappingURL=style.css.map */
